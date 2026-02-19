@@ -1,4 +1,5 @@
+neo4j
 streamlit
 pandas
 requests
-openpyxl
+lxml
